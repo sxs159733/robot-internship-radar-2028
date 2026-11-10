@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<meta name="description" content="机器人实习机会筛选计划（2028 届）· 规格书 v15 的可视化站点：目标、用户画像、采集 SOP、分级规则、基线知识库、时间线与提效方法。">
+<title>机器人实习机会筛选计划 · 2028 届</title>
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="返回页面顶部">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="16" cy="16" r="3.2"></circle>
+          <circle cx="16" cy="16" r="8.2" opacity=".55"></circle>
+          <circle cx="16" cy="16" r="13" opacity=".3"></circle>
+          <path d="M16 16 L26.5 8.5"></path>
+          <circle cx="26.5" cy="8.5" r="1.8" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>机器人实习机会筛选</strong>
+        <small>2028 届 · 规格书 v15</small>
+      </span>
+    </a>
+
+    <details class="toc-mobile" id="tocMobile">
+      <summary aria-label="打开章节目录">目录 <span class="chev" aria-hidden="true">▾</span></summary>
+      <nav class="toc-mobile-list" aria-label="移动端章节导航">
+        <a href="#overview" data-sec="overview">一 · 计划总览</a>
+        <a href="#profile" data-sec="profile">二 · 目标用户与届别口径</a>
+        <a href="#workflow" data-sec="workflow">三 · 执行步骤与固定章节</a>
+        <a href="#sop" data-sec="sop">四 · 采集 SOP 与已知陷阱</a>
+        <a href="#grading" data-sec="grading">五 · 关键词与分级规则</a>
+        <a href="#report" data-sec="report">六 · 报告规范与交付</a>
+        <a href="#baseline" data-sec="baseline">七 · v15 基线知识库</a>
+        <a href="#timeline" data-sec="timeline">八 · 2028 届时间线</a>
+        <a href="#boost" data-sec="boost">九 · 提效方法</a>
+        <a href="#increment" data-sec="increment">十 · 增量与记忆</a>
+        <a href="#glossary" data-sec="glossary">十一 · 术语、来源与局限</a>
+      </nav>
+    </details>
+
+    <a class="topbar-link" href="https://github.com/sxs159733/robot-internship-radar-2028" target="_blank" rel="noopener noreferrer">GitHub 仓库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" aria-label="侧边章节导航">
+    <div class="sidebar-title">章节导航</div>
+    <nav class="toc" id="toc" aria-label="章节导航">
+      <a href="#overview" data-sec="overview"><span>01</span> 计划总览</a>
+      <a href="#profile" data-sec="profile"><span>02</span> 目标用户与届别口径</a>
+      <a href="#workflow" data-sec="workflow"><span>03</span> 执行步骤与固定章节</a>
+      <a href="#sop" data-sec="sop"><span>04</span> 采集 SOP 与已知陷阱</a>
+      <a href="#grading" data-sec="grading"><span>05</span> 关键词与分级规则</a>
+      <a href="#report" data-sec="report"><span>06</span> 报告规范与交付</a>
+      <a href="#baseline" data-sec="baseline"><span>07</span> v15 基线知识库</a>
+      <a href="#timeline" data-sec="timeline"><span>08</span> 2028 届时间线</a>
+      <a href="#boost" data-sec="boost"><span>09</span> 提效方法</a>
+      <a href="#increment" data-sec="increment"><span>10</span> 增量与记忆</a>
+      <a href="#glossary" data-sec="glossary"><span>11</span> 术语、来源与局限</a>
+    </nav>
+    <div class="sidebar-meta">
+      基线版本 <b>v15</b><br>
+      打包时间 2026-11-07<br>
+      站点生成 2026-11-10
+    </div>
+  </aside>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="kicker">定时任务迁移包 · 自包含规格书 · 已连续运行 15 期</div>
+        <h1>机器人实习机会<br><span class="hl">筛选计划 · 2028 届</span></h1>
+        <p class="hero-lead">每天巡检湖南大学就业网 + 全网机器人 / 具身智能实习信息，按用户画像筛出对口机会，产出一份手机可读的 HTML 报告并交付。</p>
+        <div class="badge-row">
+          <span class="badge">每天 05:00 · Asia/Shanghai</span>
+          <span class="badge">FREQ=DAILY;BYHOUR=5;BYMINUTE=0</span>
+          <span class="badge">产出：单文件 HTML 报告</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 260 260" fill="none" stroke="currentColor">
+          <circle cx="130" cy="130" r="112" opacity=".13"></circle>
+          <circle cx="130" cy="130" r="82" opacity=".2"></circle>
+          <circle cx="130" cy="130" r="52" opacity=".3"></circle>
+          <circle cx="130" cy="130" r="22" opacity=".5"></circle>
+          <path d="M130 130 L130 18" opacity=".35"></path>
+          <path d="M130 130 L242 130" opacity=".35"></path>
+          <path d="M130 130 L215 55" opacity=".35"></path>
+          <path d="M130 130 L55 205" opacity=".35"></path>
+          <circle cx="130" cy="130" r="5" fill="currentColor" stroke="none"></circle>
+          <circle cx="215" cy="55" r="7" fill="currentColor" stroke="none" opacity=".9"></circle>
+          <circle cx="55" cy="205" r="5" fill="currentColor" stroke="none" opacity=".6"></circle>
+          <path d="M215 55 L215 92 L188 92 L188 118" stroke-width="2.6" opacity=".95"></path>
+          <rect x="176" y="112" width="24" height="12" rx="3" stroke-width="2.6" opacity=".95"></rect>
+          <path d="M181 124 L181 134 M195 124 L195 134" stroke-width="2.6" opacity=".95"></path>
+        </svg>
+      </div>
+    </section>
+
+    <div class="stat-grid" aria-label="计划关键数字">
+      <div class="stat"><div class="stat-num">15<span>期</span></div><div class="stat-label">打包时已连续运行</div></div>
+      <div class="stat"><div class="stat-num">58<span>天</span></div><div class="stat-label">逐日抓取窗口</div></div>
+      <div class="stat"><div class="stat-num">30–40<span>场</span></div><div class="stat-label">58 天内 HNU 宣讲会量级</div></div>
+      <div class="stat"><div class="stat-num">13<span>家</span></div><div class="stat-label">线上跟踪企业</div></div>
+      <div class="stat"><div class="stat-num">6<span>个</span></div><div class="stat-label">2028 届时间窗口</div></div>
+      <div class="stat"><div class="stat-num">11<span>条</span></div><div class="stat-label">已踩过的已知陷阱</div></div>
+    </div>
+
+    <div class="callout note hero-note">
+      <b>关于本站点</b>　内容全部取自《机器人实习筛选_规格书_v15.md》及其任务 Prompt（含第 4 节原文与交付 / 环境约束），按信息层级重新组织并补充必要的说明、概括与可视化；不添加计划之外的事实，不实时抓取或更新岗位数据。实时岗位与增量以每期 HTML 报告为准。
+    </div>
+
+    <!-- ===================== 01 计划总览 ===================== -->
+    <section id="overview" class="section">
+      <div class="section-head">
+        <div class="sec-num">01</div>
+        <div>
+          <h2>计划总览</h2>
+          <p class="sec-lead">主题、目标、五个硬要求、运行节奏与「不做什么」。</p>
+        </div>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-label">一句话目标</div>
+        每天巡检湖南大学就业网 + 全网机器人 / 具身智能实习信息，按用户画像筛出对口机会，产出一份手机可读的 HTML 报告并交付。
+      </div>
+
+      <h3>原始需求拆解出的 5 个硬要求</h3>
+      <div class="olist">
+        <div class="orow"><span class="num">1</span><div><b>筛选与「机械臂视觉力控」相关的活动</b><span>宣讲会 / 双选会 / 实习岗</span></div></div>
+        <div class="orow"><span class="num">2</span><div><b>重点抓湖南大学就业网</b><span><code>scc.hnu.edu.cn</code></span></div></div>
+        <div class="orow"><span class="num">3</span><div><b>补充网络上的其他信息</b><span>BOSS 直聘 / 实习僧 / 企业官网 / 公众号 / 就业网转载</span></div></div>
+        <div class="orow"><span class="num">4</span><div><b>每条必须给出企业简介、时间、地点</b><span>岗位则给薪资、JD、投递入口</span></div></div>
+        <div class="orow"><span class="num">5</span><div><b>附带提高效率的方法</b><span>脚本、简历、话术、内推、SOP、补短板</span></div></div>
+      </div>
+
+      <h3>五步运行流程</h3>
+      <div class="flow" aria-label="采集到交付的五步流程">
+        <div class="flow-step"><span class="flow-num">01</span><div class="flow-title">采集</div><div class="flow-desc">§5.1–5.4：就业网宣讲会 / 详情页 / 双选会 / 全网关键词</div></div>
+        <div class="flow-step"><span class="flow-num">02</span><div class="flow-title">筛选</div><div class="flow-desc">§6：按 JD 原文关键词命中打 S+ / S / A / B / 跳过</div></div>
+        <div class="flow-step"><span class="flow-num">03</span><div class="flow-title">增量</div><div class="flow-desc">§10 对比 §9 基线：只标新增 / 已失效 / 状态变化</div></div>
+        <div class="flow-step"><span class="flow-num">04</span><div class="flow-title">产出</div><div class="flow-desc">§7：单文件深色 HTML，移动端优先、无宽表格</div></div>
+        <div class="flow-step"><span class="flow-num">05</span><div class="flow-title">交付</div><div class="flow-desc">§8：主动呈现文件 + 一句话摘要 + 写记忆</div></div>
+      </div>
+
+      <h3>调度配置与产出物</h3>
+      <div class="klist">
+        <div class="krow"><div class="klabel">任务名称</div><div class="kval"><code>机器人实习机会筛选报告（2028届）</code></div></div>
+        <div class="krow"><div class="klabel">类型 / 状态</div><div class="kval"><code>recurring</code> · <code>ACTIVE</code></div></div>
+        <div class="krow"><div class="klabel">RRULE</div><div class="kval"><code>FREQ=DAILY;BYHOUR=5;BYMINUTE=0</code></div></div>
+        <div class="krow"><div class="klabel">时区</div><div class="kval"><code>Asia/Shanghai</code>（GMT+8）</div></div>
+        <div class="krow"><div class="klabel">工作目录</div><div class="kval">任意可写目录，需含 <code>output/</code> 子目录</div></div>
+        <div class="krow"><div class="klabel">产出物</div><div class="kval"><code>output/机器人实习机会筛选报告_2028届_vN.html</code>（N 从 v16 起递增）</div></div>
+      </div>
+
+      <h3>导入指令（供支持定时任务的平台直接使用）</h3>
+      <div class="olist compact">
+        <div class="orow"><span class="num">1</span><div>按文档第 3 节的调度配置创建 recurring 定时任务（每天 05:00）。</div></div>
+        <div class="orow"><span class="num">2</span><div>把文档第 4 节的「任务 Prompt」作为该定时任务的执行指令，原样写入。</div></div>
+        <div class="orow"><span class="num">3</span><div>首次运行时按第 5 节 SOP 采集数据、按第 6 节分级、按第 7 节生成报告、按第 8 节交付。</div></div>
+        <div class="orow"><span class="num">4</span><div>之后每次运行做增量对比：只标注「新增 / 已失效 / 状态变化」，基线见第 9 节。</div></div>
+        <div class="orow"><span class="num">5</span><div>每次运行结束按第 10 节写一条简短执行摘要到记忆文件，不要写报告全文。</div></div>
+      </div>
+      <p class="fine">若平台没有「定时任务」能力，则改为：每次发「执行」两个字时按文档完整跑一遍，效果等同。</p>
+
+      <h3>不做什么</h3>
+      <div class="grid-3">
+        <div class="card tight"><b>不代为行动</b><p>不替用户投递简历、不发邮件、不代注册账号。</p></div>
+        <div class="card tight"><b>不擅自判届别</b><p>不把 2027 届岗位直接判为「可投」或「不可投」，只标注口径。</p></div>
+        <div class="card tight"><b>不编造信息</b><p>不编造企业信息、JD、链接；查不到就写「未核实」。</p></div>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-label">严格约束</div>
+        不要新建任何自动化 / 定时任务（本任务本身已是定时任务）；不要在无人值守时向用户提问，缺信息就按合理默认处理并在报告里注明假设；数据查不到就如实写「未核实」，不要补全、不要推测成事实。
+      </div>
+    </section>
+
+    <!-- ===================== 02 用户画像 ===================== -->
+    <section id="profile" class="section">
+      <div class="section-head">
+        <div class="sec-num">02</div>
+        <div>
+          <h2>目标用户与届别口径</h2>
+          <p class="sec-lead">长期常量，每次运行直接复用，不要重新询问。</p>
+        </div>
+      </div>
+
+      <div class="quote">
+        <div class="quote-label">原始需求（用户原话，勿改写语义）</div>
+        我是江南大学机械工程本科专业，现在湖南大学人工智能与机器人学院攻读控制科学与工程硕士学位，我是 2028 届硕士生，我打算去企业实习。目前做的方向是机械臂的视觉力控，我拿机械创新设计大赛的江苏省一等奖和国家二等奖以及人工智能与机器人大赛的一等奖和国家二等奖，本科期间发表过一篇专利和两篇北大核心论文，研究生期间的项目经历有双臂协同视觉抓取和机械臂力控航空插头插拔，你帮我筛选一下和我相关的活动，重点关注湖南大学就业网的信息，也帮我关注一下网络上的其他信息，包括这个企业的简介，时间以及地点，以及其他可以给我提高效率的方法。
+      </div>
+
+      <h3>用户画像</h3>
+      <div class="klist">
+        <div class="krow"><div class="klabel">本科</div><div class="kval">江南大学 · 机械工程</div></div>
+        <div class="krow"><div class="klabel">硕士</div><div class="kval">湖南大学 · 人工智能与机器人学院 · 控制科学与工程</div></div>
+        <div class="krow"><div class="klabel">届别</div><div class="kval"><b class="accent">2028 届</b>（2026-11 时为研二上）</div></div>
+        <div class="krow"><div class="klabel">研究方向</div><div class="kval">机械臂视觉力控</div></div>
+        <div class="krow"><div class="klabel">项目一</div><div class="kval">双臂协同视觉抓取</div></div>
+        <div class="krow"><div class="klabel">项目二</div><div class="kval">机械臂力控航空插头插拔</div></div>
+        <div class="krow"><div class="klabel">竞赛</div><div class="kval">机械创新设计大赛 江苏省一等奖 + 国家二等奖；人工智能与机器人大赛 一等奖 + 国家二等奖</div></div>
+        <div class="krow"><div class="klabel">成果</div><div class="kval">本科期间 1 项专利 + 2 篇北大核心论文</div></div>
+        <div class="krow"><div class="klabel">目标</div><div class="kval">企业实习；<b>2027 年暑期实习是关键窗口</b></div></div>
+        <div class="krow"><div class="klabel">地理偏好</div><div class="kval">长沙本地优先（日常实习免异地），异地质优岗可接受</div></div>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-label">届别口径是最高频的坑</div>
+        多数校招写「2027 届」，用户是 <b>2028 届</b>。每遇此类岗位，必须在结论里显式写「<b>2028 届需主动向 HR 确认</b>」，不能默认可投，也不能直接剔除。
+      </div>
+    </section>
+
+    <!-- ===================== 03 执行步骤 ===================== -->
+    <section id="workflow" class="section">
+      <div class="section-head">
+        <div class="sec-num">03</div>
+        <div>
+          <h2>执行步骤与固定章节</h2>
+          <p class="sec-lead">每次运行必须完成的 8 个步骤，以及报告不可变动的章节顺序。</p>
+        </div>
+      </div>
+
+      <h3>任务正文 · 8 个步骤</h3>
+      <div class="step-list">
+        <div class="step"><div class="step-tag">采集</div><div class="step-body"><b>① 就业网宣讲会</b><p>用 §5.1 脚本抓取从今天起未来 58 天湖南大学就业网宣讲会，按 <code>school_name="湖南大学"</code> 过滤；再用 §5.2 脚本抓每场详情页，提取企业简介、时间 <code>meet_time</code>、地点 <code>address</code>、岗位 JD、投递链接 / 邮箱。</p></div></div>
+        <div class="step"><div class="step-tag">采集</div><div class="step-body"><b>② 双选会与全网</b><p>用 §5.3 查双选会状态；用 §5.4 关键词做全网检索，覆盖 BOSS 直聘 / 实习僧 / 职友集 / 企业官网 / 公众号 / 各高校就业网转载。</p></div></div>
+        <div class="step"><div class="step-tag">筛选</div><div class="step-body"><b>③ 逐条分级</b><p>按 §6 分级规则给每条机会打 S+ / S / A / B / 跳过。判断依据必须是 <b>JD 原文关键词命中</b>，不要用行业印象代替。每条保留：企业简介、时间、地点（或城市 + 远程政策）、薪资、JD 关键句、投递入口、届别口径。</p></div></div>
+        <div class="step"><div class="step-tag">增量</div><div class="step-body"><b>④ 只标变化</b><p>与 §9 基线对比，只把「本期新增」「已失效」「状态变化」标出来；基线里没变化的条目简要带过，不要每期全文重写。</p></div></div>
+        <div class="step"><div class="step-tag">产出</div><div class="step-body"><b>⑤ 生成报告</b><p>按 §7 生成单文件 HTML 报告（深色主题、移动端优先、无宽表格），存到 <code>output/</code>，文件名版本号递增。</p></div></div>
+        <div class="step"><div class="step-tag">产出</div><div class="step-body"><b>⑥ 正文回复</b><p>按 §7「移动端硬约束」写：三句话结论前置，5–8 条要点，重要数字单独成行加粗，长明细只放文件里。</p></div></div>
+        <div class="step"><div class="step-tag">产出</div><div class="step-body"><b>⑦ 主动交付</b><p>按 §8 交付：主动把 HTML 文件呈现给用户（不主动给文件用户收不到），并回传一句话结果摘要。</p></div></div>
+        <div class="step"><div class="step-tag">产出</div><div class="step-body"><b>⑧ 写入记忆</b><p>按 §10 写一条简短执行摘要到记忆文件。</p></div></div>
+      </div>
+
+      <h3>报告固定章节顺序</h3>
+      <div class="order-list">
+        <div class="order-item"><span>0</span>三句话结论</div>
+        <div class="order-item"><span>一</span>湖大宣讲会逐场筛选（S/A 展开 + 可跳过清单）</div>
+        <div class="order-item"><span>二</span>线上岗位推荐（S+ / S / A / B 分级）</div>
+        <div class="order-item"><span>三</span>长沙本地跟踪清单</div>
+        <div class="order-item"><span>四</span>2028 届时间线（6 个窗口）</div>
+        <div class="order-item"><span>五</span>提效方法（8 条）</div>
+        <div class="order-item"><span>六</span>数据来源与局限</div>
+        <div class="order-item"><span>页脚</span>期号 · 数据截至日期 · 下次运行时间</div>
+      </div>
+
+      <h3>路径、版本与增量记录</h3>
+      <div class="grid-2">
+        <div class="card tight"><b>报告命名</b><p><code>output/机器人实习机会筛选报告_2028届_vN.html</code>，N 从 16 起；先列出 <code>output/</code> 已有文件取当前最大版本号再 +1。</p></div>
+        <div class="card tight"><b>页脚必写</b><p>期号、数据截至日期、下次运行时间。</p></div>
+        <div class="card tight"><b>增量日志</b><p><code>机器人实习筛选_执行记录.md</code>，按 §10 格式<b>追加</b>一条高层摘要，不覆盖、不写报告全文或完整岗位清单；运行前先读它和上期报告做增量对比。</p></div>
+        <div class="card tight"><b>中间文件</b><p><code>tmp_careers.json</code> / <code>tmp_detail.json</code> 放工作区相对路径，不要用 <code>/tmp</code>（Git Bash 与 Windows Python 不互通）。</p></div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 采集 SOP ===================== -->
+    <section id="sop" class="section">
+      <div class="section-head">
+        <div class="sec-num">04</div>
+        <div>
+          <h2>数据采集 SOP 与 11 条已知陷阱</h2>
+          <p class="sec-lead">可运行接口的完整参数、解析要点，以及全部踩过的坑。</p>
+        </div>
+      </div>
+
+      <div class="sop-grid">
+        <div class="card sop-card">
+          <div class="card-eyebrow">§5.1</div>
+          <h3>宣讲会列表（动态日期）</h3>
+          <p>接口 <code>https://scc.hnu.edu.cn/module/getcareers</code>。<b>必须带完整 7 个筛选项 + 4 个分页项</b>，缺一个就 HTTP 400。</p>
+          <pre class="code-block">k=&amp;type=&amp;day={day}&amp;professionals=&amp;work_city=&amp;status=all&amp;order=
+&amp;start_page=1&amp;start=1&amp;count=100&amp;with_counts=1</pre>
+          <ul class="bullets">
+            <li><code>TODAY = date.today()</code>，<code>DAYS = 58</code>，逐日 <code>day</code> 抓取并去重。</li>
+            <li>接口是「云就业」跨校聚合流，必须按 <code>school_name == "湖南大学"</code> 过滤。</li>
+            <li>典型量级：58 天聚合 180–200 条 → 湖南大学 30–40 场。</li>
+            <li>列表接口的 <code>day</code> / <code>start_time</code> / <code>address</code> 常为空，<b>真实时间地点只能从详情页取</b>。</li>
+          </ul>
+        </div>
+
+        <div class="card sop-card">
+          <div class="card-eyebrow">§5.2</div>
+          <h3>宣讲会详情页</h3>
+          <p>路由 <code>https://scc.hnu.edu.cn/detail/career?id=&lt;career_talk_id&gt;</code>。数据藏在 HTML 的 <code>window.PAGE_DATA</code> 里，用 <code>raw_decode</code> 解析。</p>
+          <ul class="bullets">
+            <li><b>企业信息在 <code>career.company</code> 子对象</b>，不在 <code>career</code> 顶层。</li>
+            <li><b>时间字段是 <code>career.meet_time</code></b>，格式「2026年11月11日 15:00」。</li>
+            <li>输出字段：<code>id / company_name / meet_time / address / intro / scale / industry / stock_code / apply_url / job_mail / jobs / practices</code>。</li>
+            <li>企业简介与 JD 需去 HTML 标签并截断（简介 500 字，JD 300 字）。</li>
+          </ul>
+        </div>
+
+        <div class="card sop-card">
+          <div class="card-eyebrow">§5.3</div>
+          <h3>双选会</h3>
+          <pre class="code-block">https://scc.hnu.edu.cn/module/getjobfairs?start=0&amp;count=30&amp;with_counts=1&amp;status=all</pre>
+          <ul class="bullets">
+            <li><b>只能用这一组最小参数</b>，多加 <code>keyword/type/panel_id</code> 会返回 <code>42000 Database Exception</code>。</li>
+            <li>企业清单：<code>https://scc.hnu.edu.cn/detail/jobfair?id=&lt;fair_id&gt;</code> → HTML 内嵌 <code>"companies":[...]</code>，找首个 <code>"company_name":"</code> 后向前回溯最近的 <code>[</code>，再 <code>raw_decode</code>。</li>
+            <li>字段：<code>apply_id / company_id / company_name / professionals / field_no / job_list / recruitment_num</code>；<code>field_no</code> 常为空。</li>
+          </ul>
+        </div>
+
+        <div class="card sop-card">
+          <div class="card-eyebrow">§5.4</div>
+          <h3>全网检索关键词</h3>
+          <p>每次至少跑 <b>8–12 条</b>；联网检索偶发超时就重试或改用网页抓取，<b>不要因此跳过线上岗位板块</b>。</p>
+          <div class="chips small">
+            <span class="chip">机械臂 视觉力控 实习生 招聘</span>
+            <span class="chip">机器人 力控 实习生 阻抗控制 导纳控制</span>
+            <span class="chip">力位混合控制 实习 / 柔顺控制 实习</span>
+            <span class="chip">具身智能 机器人 实习 招聘 长沙</span>
+            <span class="chip">视比特机器人 实习生</span>
+            <span class="chip">蓝思智能 实习生</span>
+            <span class="chip">梅卡曼德 长沙 实习</span>
+            <span class="chip">非夕科技 flexiv 实习生 力控</span>
+            <span class="chip">曦诺未来 Xynova 校招 实习</span>
+            <span class="chip">银河通用 / 自变量机器人 / 接物智能 实习</span>
+            <span class="chip">2027 暑期实习 机器人 具身智能 提前批</span>
+            <span class="chip">湖南大学 实习生供需洽谈会 / 双选会 2027</span>
+          </div>
+          <p class="fine">检索源：BOSS 直聘、实习僧、职友集、牛客、企业官网与公众号、各高校就业网转载、百度爱企查（工商信息）。</p>
+        </div>
+      </div>
+
+      <h3>§5.5 已知陷阱清单（11 条，全部踩过，勿重犯）</h3>
+      <div class="trap-grid">
+        <div class="trap"><span class="trap-n">01</span><div><b>跨校聚合流</b><p><code>getcareers</code> 返回 20+ 校混合数据，必须按 <code>school_name == "湖南大学"</code> 过滤，否则会把长沙理工 / 湘潭大学场次算进来。</p></div></div>
+        <div class="trap"><span class="trap-n">02</span><div><b>7 参数必须全带</b><p>只带 <code>day</code> 或只带 <code>start</code> 会 400。</p></div></div>
+        <div class="trap"><span class="trap-n">03</span><div><b>分页失效</b><p><code>start=101</code> 返回空，<code>start_page=2</code> 返回与第 1 页相同。<b>唯一可靠分页 = 逐日 <code>day</code> 抓取</b>。</p></div></div>
+        <div class="trap"><span class="trap-n">04</span><div><b>企业在 career.company</b><p>企业信息在 <code>career.company</code> 子对象；前几版误用 <code>text.find('"career"')</code> 回溯导致全量解析失败。</p></div></div>
+        <div class="trap"><span class="trap-n">05</span><div><b>时间字段是 meet_time</b><p><code>career.meet_time</code>（「2026年11月11日 15:00」），不是 <code>day</code> / <code>start_time</code>。</p></div></div>
+        <div class="trap"><span class="trap-n">06</span><div><b>Windows 上用 curl</b><p>Python <code>urllib</code> 访问 <code>scc.hnu.edu.cn</code> 报 WinError 10061，必须用 <code>subprocess</code> 调 <code>curl</code>。</p></div></div>
+        <div class="trap"><span class="trap-n">07</span><div><b>不要用 /tmp</b><p><code>/tmp</code> 在 Git Bash 与 Windows Python 之间不互通，中间文件一律放工作区相对路径。</p></div></div>
+        <div class="trap"><span class="trap-n">08</span><div><b>中文参数单次编码</b><p>中文参数只能单次 UTF-8 percent-encode，用 <code>--data-urlencode</code> 会二次编码导致返回空。</p></div></div>
+        <div class="trap"><span class="trap-n">09</span><div><b>menu_id=3231 是死栏目</b><p>「实习招聘」栏目已连续 11 期确认：最新条目停在 2026-10-14，六成为校园大使 / HR 实习并混有 2024 旧帖。<b>不要当岗池</b>，每期只需一句话确认。</p></div></div>
+        <div class="trap"><span class="trap-n">10</span><div><b>占位企业「就业办2019」</b><p>企业名未公开的占位场，需查证或标注「地点疑似科创港，勿盲跑」；科创港校区距南校区约 18 km，地铁 3 号线直达，2026 年 9 月才启用。</p></div></div>
+        <div class="trap"><span class="trap-n">11</span><div><b>标「实习宣讲」≠ 企业实习</b><p>如「香港城市大学（东莞）」实为招硕士研究生升学。</p></div></div>
+      </div>
+    </section>
+
+    <!-- ===================== 05 分级规则 ===================== -->
+    <section id="grading" class="section">
+      <div class="section-head">
+        <div class="sec-num">05</div>
+        <div>
+          <h2>关键词命中集与分级规则</h2>
+          <p class="sec-lead">判断依据必须是 JD 原文关键词命中，不要用行业印象代替。</p>
+        </div>
+      </div>
+
+      <h3>关键词命中集（用于扫 JD 原文，命中即入池）</h3>
+      <div class="kw-grid">
+        <div class="kw-card kw-1">
+          <div class="kw-head"><b>一级 · 直接对口</b><span>13 词</span></div>
+          <div class="chips">
+            <span class="chip chip-l1">阻抗控制</span><span class="chip chip-l1">导纳控制</span><span class="chip chip-l1">力位混合控制</span><span class="chip chip-l1">力-位协同</span><span class="chip chip-l1">柔顺控制</span><span class="chip chip-l1">零力拖动</span><span class="chip chip-l1">视觉伺服</span><span class="chip chip-l1">手眼标定</span><span class="chip chip-l1">DH 参数标定</span><span class="chip chip-l1">机械臂运动学</span><span class="chip chip-l1">接触式操作</span><span class="chip chip-l1">柔顺装配</span><span class="chip chip-l1">双臂协同</span>
+          </div>
+        </div>
+        <div class="kw-card kw-2">
+          <div class="kw-head"><b>二级 · 强相关</b><span>9 组</span></div>
+          <div class="chips">
+            <span class="chip chip-l2">运动控制</span><span class="chip chip-l2">轨迹规划</span><span class="chip chip-l2">3D 视觉</span><span class="chip chip-l2">机器视觉</span><span class="chip chip-l2">机器人动力学</span><span class="chip chip-l2">EtherCAT</span><span class="chip chip-l2">重力补偿</span><span class="chip chip-l2">MuJoCo / Isaac Sim</span><span class="chip chip-l2">sim2real</span>
+          </div>
+        </div>
+        <div class="kw-card kw-3">
+          <div class="kw-head"><b>三级 · 可迁移</b><span>7 组</span></div>
+          <div class="chips">
+            <span class="chip chip-l3">控制理论</span><span class="chip chip-l3">非线性控制</span><span class="chip chip-l3">C++/Python</span><span class="chip chip-l3">ROS</span><span class="chip chip-l3">PID</span><span class="chip chip-l3">MPC</span><span class="chip chip-l3">Diffusion Policy / VLA / 强化学习</span>
+          </div>
+        </div>
+      </div>
+      <div class="kw-ex">
+        <div class="kw-head"><b>排除类</b><span>命中即跳过</span></div>
+        <div class="chips">
+          <span class="chip chip-ex">NLP</span><span class="chip chip-ex">大模型应用</span><span class="chip chip-ex">广告</span><span class="chip chip-ex">金融</span><span class="chip chip-ex">保险</span><span class="chip chip-ex">建筑</span><span class="chip chip-ex">化工</span><span class="chip chip-ex">电力生产</span><span class="chip chip-ex">医药</span><span class="chip chip-ex">教培</span><span class="chip chip-ex">纯营销</span><span class="chip chip-ex">纯升学</span>
+        </div>
+      </div>
+
+      <h3>分级判定标准</h3>
+      <div class="grade-grid">
+        <div class="grade g-sp"><div class="grade-head"><span class="grade-dot"></span><b>S+</b></div><p>JD 逐字命中 <b>≥4 个一级词</b>，且加分项命中用户奖项 / 专利 / 论文。</p></div>
+        <div class="grade g-s"><div class="grade-head"><span class="grade-dot"></span><b>S</b></div><p>命中 <b>2–3 个一级词</b>，或力控 / 视觉力控为企业核心技术标签。</p></div>
+        <div class="grade g-a"><div class="grade-head"><span class="grade-dot"></span><b>A</b></div><p>命中 <b>1 个一级词 + 多个二级词</b>，方向高度相关。</p></div>
+        <div class="grade g-b"><div class="grade-head"><span class="grade-dot"></span><b>B</b></div><p>仅二级 / 三级词命中，或方向相邻但场景不同（外骨骼、商用服务机器人）。</p></div>
+        <div class="grade g-skip"><div class="grade-head"><span class="grade-dot"></span><b>跳过</b></div><p>全为排除类，或只招营销 / 管培 / 生产岗。</p></div>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-label">每条记录必须写全</div>
+        企业简介（成立时间 / 地点 / 规模 / 融资或上市 / 产品）→ 岗位名与人数 → 薪资 → 时间 → 地点 → JD 关键句原文 → 投递入口 → <b>届别口径</b>。
+      </div>
+    </section>
+
+    <!-- ===================== 06 报告规范与交付 ===================== -->
+    <section id="report" class="section">
+      <div class="section-head">
+        <div class="sec-num">06</div>
+        <div>
+          <h2>报告规范与交付</h2>
+          <p class="sec-lead">用户主要在手机微信看，移动端硬约束优先于一切排版偏好。</p>
+        </div>
+      </div>
+
+      <h3>§7 移动端硬约束（7 条）</h3>
+      <div class="olist">
+        <div class="orow"><span class="num">1</span><div><b>不要宽表格</b><span>手机放不下 4 列以上，宁可拆成分块列表</span></div></div>
+        <div class="orow"><span class="num">2</span><div><b>每行短</b><span>一行一个信息点，避免长句堆数字</span></div></div>
+        <div class="orow"><span class="num">3</span><div><b>结论前置</b><span>第一屏先给「本期最重要的 3 条结论」</span></div></div>
+        <div class="orow"><span class="num">4</span><div><b>金额保留两位小数</b><span>不堆四位</span></div></div>
+        <div class="orow"><span class="num">5</span><div><b>重要数字单独成行、加粗</b></div></div>
+        <div class="orow"><span class="num">6</span><div><b>少用 Markdown 标题层级</b><span>用空行 + 加粗分段</span></div></div>
+        <div class="orow"><span class="num">7</span><div><b>正文回复只留 5–8 条要点</b><span>长明细放文件里给路径</span></div></div>
+      </div>
+
+      <h3>HTML 固定样式</h3>
+      <div class="grid-2">
+        <div class="card tight"><b>布局</b><p>单文件、内联 CSS、<code>viewport</code> 必带、<code>max-width:720px</code> 居中；<code>@media(max-width:480px)</code> 缩小 padding 与字号。</p></div>
+        <div class="card tight"><b>深色主题</b><p><code>body #0d1117</code> / 文字 <code>#e6edf3</code> / 卡片 <code>#161b22</code> / 边框 <code>#30363d</code>。</p></div>
+        <div class="card tight"><b>分级色标</b><p>S+ <code>#238636</code>、S <code>#1f6feb</code>、A <code>#8957e5</code>、B <code>#6e7681</code>、新增 <code>#f0883e</code>、已过 <code>#da3633</code>。</p></div>
+        <div class="card tight"><b>固定组件</b><p>结论框 <code>.summary-box</code>、警告框 <code>.warn</code>、提示框 <code>.tip</code>。</p></div>
+      </div>
+
+      <h3>命名</h3>
+      <p><code>output/机器人实习机会筛选报告_2028届_vN.html</code>，N 从上期 +1（当前基线 v15 → 下次 v16）。</p>
+
+      <h3>§8 交付步骤（能力映射）</h3>
+      <div class="deliver-grid">
+        <div class="deliver"><div class="deliver-goal">让用户拿到 HTML</div><div><b>WorkBuddy</b>　调用文件呈现能力传入绝对路径</div><div><b>其他平台</b>　上传附件 / 输出可下载链接</div></div>
+        <div class="deliver"><div class="deliver-goal">回传一句话结果</div><div><b>WorkBuddy</b>　<code>send_automation_result</code></div><div><b>其他平台</b>　定时任务概览 / 运行日志摘要</div></div>
+        <div class="deliver"><div class="deliver-goal">正文简要总结</div><div><b>WorkBuddy</b>　正常回复，遵守第 7 节移动端约束</div><div><b>其他平台</b>　同左</div></div>
+        <div class="deliver"><div class="deliver-goal">持久化记忆</div><div><b>WorkBuddy</b>　写 <code>memory.md</code> 一条摘要</div><div><b>其他平台</b>　写入该 Agent 的长期记忆</div></div>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-label">关键提醒</div>
+        不要只在正文里说「报告已生成」而不主动附文件——用户在别的客户端可能收不到附件；<b>记忆文件只写高层摘要</b>，不要写报告全文、不要把完整岗位清单塞进去。
+      </div>
+    </section>
+
+    <!-- ===================== 07 基线知识库 ===================== -->
+    <section id="baseline" class="section">
+      <div class="section-head">
+        <div class="sec-num">07</div>
+        <div>
+          <h2>v15 基线知识库</h2>
+          <p class="sec-lead">首次运行直接沿用，不要从零查。下表为规格书第 9 节的基线状态。</p>
+        </div>
+      </div>
+
+      <div class="section-subhead"><h3>9.1 线上跟踪 13 家（按匹配度）</h3><span>按分级分组呈现</span></div>
+
+      <div class="grade-group">
+        <div class="group-title"><span class="g-pill g-sp">S+</span> 1 家</div>
+        <div class="company">
+          <div class="company-head"><b>曦诺未来 Xynova</b><span class="company-loc">杭州</span></div>
+          <div class="company-body">2024 年底成立，400+ 人，融资约 15 亿，估值 10 亿美元，投资方含宁德时代 / 小米 / 京东 / 理想 / 美团 / 蔚来；产品 Flex 1/2 灵巧手、Prima 1（力控精度 0.05N）。「运动控制算法工程师」4 人硕士，JD 逐字命中阻抗 / 导纳 / 力位混合 / 零力拖动 / 机械臂运动学 / DH 标定 / 手眼标定，加分项原文「参加过机械创新设计大赛并获奖」「有专利或学术论文者优先」→ 用户全中。2026-11-06 官方公众号刚发「2027 届校园招聘启动」→ 趁热投。投递 <code>www.xynova.com.cn</code> / BOSS。</div>
+          <div class="company-meta"><span class="tag warn-tag">2028 届需主动问 HR</span></div>
+        </div>
+      </div>
+
+      <div class="grade-group">
+        <div class="group-title"><span class="g-pill g-s">S</span> 5 家</div>
+        <div class="company-grid">
+          <div class="company"><div class="company-head"><b>银河通用</b><span class="company-loc">北京</span></div><div class="company-body">2023-05 成立，2025 世界人形机器人运动会应用场景赛冠军。「机器人全身力控算法实习生」，JD 原文「阻抗控制、导纳控制」+ PID / LQR / MPC + 灵巧手动力学仿真，6–10K。</div><div class="company-meta"><code>zhipin.com/job_detail/c71404cdadaf926603Z60ti4F1pY</code><span class="tag">v15 新增 · 最高优先</span></div></div>
+          <div class="company"><div class="company-head"><b>接物智能科技</b><span class="company-loc">杭州</span></div><div class="company-body">2026-01-16 成立，钱塘区三花工业园，20–99 人。「控制算法工程师（实习生）」硕士 4 天/周、6 个月，JD「腱驱灵巧手 + PID + 阻抗控制 + 力-位混合控制 + MPC + MuJoCo/Isaac Sim」。</div><div class="company-meta"><code>zhipin.com/job_detail/134a9eafd415c24e0nJ_39u9FVdV</code><span class="tag">v15 新增</span></div></div>
+          <div class="company"><div class="company-head"><b>视比特机器人</b><span class="company-loc">长沙岳麓</span></div><div class="company-body">2018 成立，国家级专精特新「小巨人」，官方定位「3D 视觉感知与机器人柔性控制深度融合」，BOSS 38 岗。「深度学习算法实习生」<b>截止 11/30</b>，要求毕业时间 2027 年左右 → 2028 届需开场说明。3D 视觉算法工程师 16–25K。</div><div class="company-meta"><span class="tag warn-tag">2028 届需主动向 HR 确认</span></div></div>
+          <div class="company"><div class="company-head"><b>蓝思智能 / 湖南具身智能创新中心</b><span class="company-loc">长沙经开区</span></div><div class="company-body">中心 2025-11-26 投运，7000 ㎡，部署机器人 120+ 台，集聚 30 家企业；运营方蓝思 70% + 智元 15% + 东方数智 15%，法人周群飞；<b>技委会主任 = 王耀南院士</b>（湖大教授，用户所在学院国家工程研究中心主任）。算法工程师 25–45K（JD「ICRA/CVPR 论文优先」）；「机械电气实习生（全白班）」BOSS 8 天前更新。地址：创新中心 1 栋 2 楼。</div><div class="company-meta"><span class="tag">内推通道①</span></div></div>
+          <div class="company"><div class="company-head"><b>非夕科技 Flexiv</b><span class="company-loc">上海 / 佛山 / 北京 / 深圳</span></div><div class="company-body">2016 成立，斯坦福团队，工业级力控 + 计算机视觉 + AI 自适应机器人。「机器人工程师实习生 A05512」BOSS 7 天前更新，均薪 5.2K。</div><div class="company-meta"><code>flexiv.cn/join</code> · <code>flexivrobotics.jobs.feishu.cn</code></div></div>
+        </div>
+      </div>
+
+      <div class="grade-group">
+        <div class="group-title"><span class="g-pill g-a">A</span> 4 家</div>
+        <div class="company-grid">
+          <div class="company"><div class="company-head"><b>自变量机器人</b><span class="company-loc">深圳</span></div><div class="company-body">2023-09 成立，国内首个端到端具身大模型，B 轮估值 200 亿，2027 届核心算法岗年薪 80–120 万；2026-07 推送明确「2027 届提前批 &amp; 暑期实习」。</div><div class="company-meta"><span class="tag">v15 新增</span></div></div>
+          <div class="company"><div class="company-head"><b>日冕机器人</b><span class="company-loc">北京海淀</span></div><div class="company-body">「具身智能精细操作（运动控制）实习生」8000–10000/月，JD「力位协同控制、电机底层驱动到真机闭环」「柔顺控制 / 阻抗导纳 / 力位混合」。实习岗中薪资最高档。</div></div>
+          <div class="company"><div class="company-head"><b>智子力控</b><span class="company-loc">上海浦东</span></div><div class="company-body">2024-09 成立，200–300 元/天，「机器人运动控制实习生」JD「机械臂控制 / 力控 / EtherCAT / 扭矩编码器 / 零重力拖拽 / 重力补偿」。公司名即方向，但需评估稳定性。</div></div>
+          <div class="company"><div class="company-head"><b>梅卡曼德</b><span class="company-loc">长沙 / 北京</span></div><div class="company-body">2016 成立，清华海归团队；长沙分公司 2025-06-26 成立，长沙经开区螺丝塘 1 号德普五和企业园一期 6 栋 404，BOSS 27 岗。「机器视觉应用工程师（长沙）」8 天前更新；「3D 视觉算法实习生」250–330 元/天，北京，硕士，≥4 天/周，可转正。</div></div>
+        </div>
+      </div>
+
+      <div class="grade-group">
+        <div class="group-title"><span class="g-pill g-b">B</span> 3 家</div>
+        <div class="company-grid">
+          <div class="company"><div class="company-head"><b>珞石</b><span class="company-loc">上海嘉定 / 北京</span></div><div class="company-body">「具身智能实习生」4–8K，JD 偏机械手 SDK / 轨迹规划 / 3D 相机 / VR 遥操作；2027 届校招已启动。</div></div>
+          <div class="company"><div class="company-head"><b>奇诺动力 XenoDynamics</b><span class="company-loc">长沙岳麓含浦</span></div><div class="company-body">2015 成立，2021 亿元 A 轮（源码领投），外骨骼方向。「机器人运动控制算法实习生」150–250 元/天，JD「传统控制理论 / 非线性控制 / 机器人动力学」，注明「不符合能力要求者勿投」。</div></div>
+          <div class="company"><div class="company-head"><b>普渡机器人</b><span class="company-loc">深圳 / 长沙</span></div><div class="company-body"><b>2028 届实习生项目确认在招</b>（<code>pudutech.zhiye.com/campus</code> 有「实习生职位」标签，2026-10-27 全面启动），主业商用服务机器人，力控用不上 → 保底。</div></div>
+        </div>
+      </div>
+
+      <div class="section-subhead"><h3>9.2 长沙本地 5 家（日常实习免异地）</h3><span>地理偏好：长沙本地优先</span></div>
+      <div class="local-grid">
+        <div class="local"><span class="g-pill g-s">S</span><div><b>视比特</b><small>长沙岳麓</small></div></div>
+        <div class="local"><span class="g-pill g-s">S</span><div><b>蓝思智能 / 具身中心</b><small>长沙经开区</small></div></div>
+        <div class="local"><span class="g-pill g-a">A</span><div><b>梅卡曼德长沙</b><small>长沙经开区</small></div></div>
+        <div class="local"><span class="g-pill g-b">B</span><div><b>奇诺动力</b><small>长沙岳麓含浦</small></div></div>
+        <div class="local"><span class="g-pill g-b">B</span><div><b>万为机器人</b><small>长沙岳麓麓谷</small></div></div>
+      </div>
+
+      <div class="section-subhead"><h3>9.3 内推通道（按优先级）</h3><span>与场次无关，可随时推进</span></div>
+      <div class="olist">
+        <div class="orow"><span class="num">1</span><div><b>王耀南院士 → 蓝思智能 / 湖南具身智能创新中心</b><span>最强；用户所在学院天然连接，需通过导师确认可行性</span></div></div>
+        <div class="orow"><span class="num">2</span><div><b>星邦智能 ↔ 湖大 / 中南共建联合实验室</b><span>→ 运动控制岗；11/11 宣讲已过，但内推不受场次限制</span></div></div>
+        <div class="orow"><span class="num">3</span><div><b>飒智智能官方 HR 口径（人事总监邱飞）</b><span>「研发岗先看专业是否对口，再看项目经历、学科竞赛和相关实习，同时参考在校成绩」→ 直接作为简历排序依据</span></div></div>
+        <div class="orow"><span class="num">4</span><div><b>已入职师兄师姐</b></div></div>
+      </div>
+
+      <div class="section-subhead"><h3>9.7 已失效 / 需核实</h3><span>避免重复推荐</span></div>
+      <div class="mini-list">
+        <div><span class="tag dead-tag">已失效</span> 树根互联「具身智能仿真算法实习生」已关闭（BOSS 显示职位已关闭），勿再推；替代为「AI 算法实习生（大模型与智能体方向）」</div>
+        <div><span class="tag dead-tag">已失效</span> 灵动星核（深圳）投递截止 2026-10-22 已过</div>
+        <div><span class="tag dead-tag">死栏目</span> 「实习招聘」栏目 <code>menu_id=3231</code>，11 期确认</div>
+        <div><span class="tag dead-tag">已过</span> 11/09 特斯拉 T-STAR 与 11/11 星邦宣讲均已过；T-STAR 原文「2027 届及以后」→ 2028 届可投但无机器人对口岗，定位为大厂背书而非对口</div>
+        <div><span class="tag">待核实</span> 曦诺未来 2028 届口径、视比特实习岗届别实际口径、蓝思智能王耀南通道是否走通、银河通用 / 接物智能投递反馈、视比特 11/30 截止后是否更新</div>
+      </div>
+
+      <div class="callout note">
+        <div class="callout-label">计划执行进度（来自执行记录，非 v15 基线）</div>
+        截至 2026-11-10，该计划已按规格书运行至第 18 期（报告 v18）。本站点只呈现规格书 v15 的静态计划内容，实时岗位与「本期新增 / 已失效 / 状态变化」以每期 HTML 报告及《机器人实习筛选_执行记录.md》为准。
+      </div>
+    </section>
+
+    <!-- ===================== 08 时间线 ===================== -->
+    <section id="timeline" class="section">
+      <div class="section-head">
+        <div class="sec-num">08</div>
+        <div>
+          <h2>2028 届 6 个时间窗口</h2>
+          <p class="sec-lead">从现在到 2028 届秋招的固定节奏，两个关键窗口不可错过。</p>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-when">现在 – 12 月</div><div class="tl-title">线上投递窗口</div><div class="tl-desc">曦诺趁推送热度、银河通用 / 接物智能 BOSS 直聊、视比特 11/30 截止。</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-when">2027.01 – 02</div><div class="tl-title">寒假补短板</div><div class="tl-desc">补 learning-based manipulation 短板 + 60 秒项目视频 + A/B 双版本简历。</div></div>
+        <div class="tl-item key"><div class="tl-dot"></div><div class="tl-when">2027.03 – 04</div><div class="tl-title">暑期实习提前批（最关键）</div><div class="tl-desc">湖大春招双选会同期；这是 2027 年暑期实习的主窗口。</div><span class="tl-flag">最关键</span></div>
+        <div class="tl-item key"><div class="tl-dot"></div><div class="tl-when">2027.05</div><div class="tl-title">湖大实习生供需洽谈会</div><div class="tl-desc">每年 5 月中旬，2026-05-16 办过 2027 届 → 2027 年对应 2028 届，固定窗口不可错过。</div><span class="tl-flag">固定窗口</span></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-when">2027.06 – 08</div><div class="tl-title">暑期实习执行期</div><div class="tl-desc">目标 1–2 段对口经历。</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-when">2027.09 – 11</div><div class="tl-title">2028 届秋招正式窗口</div><div class="tl-desc">求职周期收口。</div></div>
+      </div>
+    </section>
+
+    <!-- ===================== 09 提效方法 ===================== -->
+    <section id="boost" class="section">
+      <div class="section-head">
+        <div class="sec-num">09</div>
+        <div>
+          <h2>提效方法与关键词对齐</h2>
+          <p class="sec-lead">§9.5 的 8 条方法每期保留、按需更新。</p>
+        </div>
+      </div>
+
+      <div class="boost-grid">
+        <div class="boost"><span class="boost-n">01</span><div><b>就业网巡检脚本</b><p>见 §5.1 / §5.2，可复用。</p></div></div>
+        <div class="boost"><span class="boost-n">02</span><div><b>关键词对齐翻译表</b><p>见 §9.6（下方）。</p></div></div>
+        <div class="boost"><span class="boost-n">03</span><div><b>简历 A/B 双版本</b><p><b>A 力控版</b>（航空插头插拔 + 阻抗控制 + DH 标定）投曦诺 / 银河通用 / 接物智能 / 智子力控 / 日冕；<b>B 视觉版</b>（双臂协同视觉抓取 + 手眼标定 + 3D 视觉）投视比特 / 梅卡曼德 / 蓝思智能。差异只在项目描述顺序与关键词权重。</p></div></div>
+        <div class="boost"><span class="boost-n">04</span><div><b>60 秒项目视频</b><p>手机拍「航空插头插拔 demo」，展示力控过程 / 视觉引导对准 / 插拔成功，附在邮件或 BOSS 开场白。</p></div></div>
+        <div class="boost span-2"><span class="boost-n">05</span><div><b>BOSS 开场白模板</b><div class="quote inline-quote">您好，我是湖南大学人工智能与机器人学院控制科学与工程硕士（2028届），方向是机械臂视觉力控。做过双臂协同视觉抓取和机械臂力控航空插头插拔项目，有阻抗控制/力位混合控制实操经验。本科期间获机械创新设计大赛国二+省一、人工智能与机器人大赛国二，发表专利1项+北大核心论文2篇。看到贵司[岗位名]JD中的[关键词]与我的项目经历高度匹配，请问2028届可以投递吗？</div></div></div>
+        <div class="boost"><span class="boost-n">06</span><div><b>内推优先级</b><p>见 §9.3：王耀南院士通道 → 星邦联合实验室 → 飒智 HR 口径 → 已入职师兄师姐。</p></div></div>
+        <div class="boost"><span class="boost-n">07</span><div><b>30 分钟周巡检 SOP</b><p>湖大就业网 5 分钟 / BOSS 按「力控 实习」「阻抗控制 实习」最新排序 10 分钟 / 实习僧按城市过滤 5 分钟 / 行业公众号 10 分钟。</p></div></div>
+        <div class="boost span-2"><span class="boost-n">08</span><div><b>短板补齐 4 周计划</b><p>Diffusion Policy / VLA 是多数头部 JD 出现但用户未涉及的短板。第 1 周精读论文跑通 demo → 第 2 周 MuJoCo / Isaac Sim 复现力控 + 学习 demo → 第 3 周给现有项目加简单学习模块 → 第 4 周整理 GitHub repo + 简历描述。</p></div></div>
+      </div>
+
+      <div class="section-subhead"><h3>9.6 关键词对齐翻译表</h3><span>把学术用语换成 JD 工业用语</span></div>
+      <div class="translate">
+        <div class="tr-row"><div class="tr-a">视觉力控</div><div class="tr-arrow" aria-hidden="true">→</div><div class="tr-b">力位混合控制 / 力-位协同控制</div></div>
+        <div class="tr-row"><div class="tr-a">机械臂插拔</div><div class="tr-arrow" aria-hidden="true">→</div><div class="tr-b">柔顺装配 / 接触式操作</div></div>
+        <div class="tr-row"><div class="tr-a">双臂协同抓取</div><div class="tr-arrow" aria-hidden="true">→</div><div class="tr-b">双臂协同操作 / 多臂协调</div></div>
+        <div class="tr-row"><div class="tr-a">阻抗控制实验</div><div class="tr-arrow" aria-hidden="true">→</div><div class="tr-b">阻抗 / 导纳控制算法开发与调试</div></div>
+        <div class="tr-row"><div class="tr-a">视觉引导</div><div class="tr-arrow" aria-hidden="true">→</div><div class="tr-b">手眼标定 / 视觉伺服</div></div>
+        <div class="tr-row"><div class="tr-a">机械创新大赛获奖</div><div class="tr-arrow" aria-hidden="true">→</div><div class="tr-b">「参加过机械创新设计大赛并获奖」（曦诺 JD 原文）</div></div>
+      </div>
+    </section>
+
+    <!-- ===================== 10 增量与记忆 ===================== -->
+    <section id="increment" class="section">
+      <div class="section-head">
+        <div class="sec-num">10</div>
+        <div>
+          <h2>增量对比与记忆规则</h2>
+          <p class="sec-lead">每期只写变化，基线里没变化的条目简要带过。</p>
+        </div>
+      </div>
+
+      <h3>每期必须做的对比</h3>
+      <div class="grid-2">
+        <div class="card tight"><b>与基线逐条比对</b><p>与 §9.1 / §9.2 基线逐条比对，标注 <code>新增</code> / <code>已失效</code> / <code>状态变化</code>（薪资、截止日、更新日期、届别口径）。</p></div>
+        <div class="card tight"><b>湖大宣讲会</b><p>与上一期场次数对比，说明新增 / 过期场次；若出现对口场次，立刻升到结论第一条。</p></div>
+        <div class="card tight"><b>双选会</b><p>一句话说明是否有未举办场次（11 月起长期为「13 场全部已结束，下一波 2027.03」）。</p></div>
+        <div class="card tight"><b>死栏目</b><p>一句话确认即可，不必展开。</p></div>
+      </div>
+
+      <h3>记忆文件写法（追加，不要覆盖）</h3>
+      <pre class="code-block">### YYYY-MM-DD（第 N 次运行）
+- 产出：《..._vN.html》
+- 接口状态：成功/异常，抓 X 天 → HNU Y 场，详情页 A/B 解析成功
+- 本期新增：2–4 条（企业名 + 一句话关键 JD/数据）
+- 状态变化：1–3 条
+- 下次重点：3–5 条（待核实事项 + 固定窗口提醒）</pre>
+
+      <div class="callout warn">
+        <div class="callout-label">禁止</div>
+        只写高层摘要，禁止把报告全文、完整岗位清单、长表格塞进记忆文件。
+      </div>
+    </section>
+
+    <!-- ===================== 11 术语、来源与局限 ===================== -->
+    <section id="glossary" class="section">
+      <div class="section-head">
+        <div class="sec-num">11</div>
+        <div>
+          <h2>关键术语、数据来源与局限</h2>
+          <p class="sec-lead">计划中反复出现的技术词、接口字段与工程约束，以及数据的边界。</p>
+        </div>
+      </div>
+
+      <h3>关键术语</h3>
+      <div class="term-grid">
+        <div class="term"><div class="term-name">阻抗控制 / 导纳控制</div><div class="term-desc">§6 一级（直接对口）关键词，力控类 JD 的核心判据。</div></div>
+        <div class="term"><div class="term-name">力位混合控制</div><div class="term-desc">一级关键词；用户学术用语「视觉力控」在 JD 中的工业对应词（§9.6）。</div></div>
+        <div class="term"><div class="term-name">柔顺控制 / 零力拖动</div><div class="term-desc">一级关键词，常见于拖动示教与柔顺接触类岗位描述。</div></div>
+        <div class="term"><div class="term-name">视觉伺服 / 手眼标定</div><div class="term-desc">一级关键词；「视觉引导」对应「手眼标定 / 视觉伺服」（§9.6）。</div></div>
+        <div class="term"><div class="term-name">柔顺装配 / 接触式操作</div><div class="term-desc">一级关键词；「机械臂插拔」的工业对应词（§9.6）。</div></div>
+        <div class="term"><div class="term-name">双臂协同</div><div class="term-desc">一级关键词；对应项目「双臂协同视觉抓取」。</div></div>
+        <div class="term"><div class="term-name">DH 参数标定 / 机械臂运动学</div><div class="term-desc">一级关键词，属运动学建模与标定方向。</div></div>
+        <div class="term"><div class="term-name">sim2real / MuJoCo / Isaac Sim</div><div class="term-desc">§6 二级关键词；仿真到真机迁移与仿真平台。</div></div>
+        <div class="term"><div class="term-name">Diffusion Policy / VLA</div><div class="term-desc">§6 三级关键词，也是 §9.5 短板补齐 4 周计划的对象。</div></div>
+        <div class="term"><div class="term-name">S+ / S / A / B / 跳过</div><div class="term-desc">§6 分级，依据 JD 原文一级词命中数量与加分项，不以行业印象判定。</div></div>
+        <div class="term"><div class="term-name">届别口径</div><div class="term-desc">多数校招写 2027 届、用户是 2028 届；须显式写「2028 届需主动向 HR 确认」。</div></div>
+        <div class="term"><div class="term-name">school_name</div><div class="term-desc">跨校聚合流中用于过滤「湖南大学」场次的字段。</div></div>
+        <div class="term"><div class="term-name">meet_time / address</div><div class="term-desc">详情页 <code>career.meet_time</code>（「2026年11月11日 15:00」）与 <code>address</code>；列表接口常为空。</div></div>
+        <div class="term"><div class="term-name">window.PAGE_DATA</div><div class="term-desc">宣讲会详情页内嵌的数据容器，用 <code>raw_decode</code> 解析，企业信息在 <code>career.company</code>。</div></div>
+        <div class="term"><div class="term-name">menu_id=3231</div><div class="term-desc">「实习招聘」死栏目，不当岗池，每期一句话确认。</div></div>
+        <div class="term"><div class="term-name">未核实</div><div class="term-desc">查不到时的固定写法；不补全、不推测成事实。</div></div>
+      </div>
+
+      <h3>数据来源</h3>
+      <div class="source-grid">
+        <div class="card tight"><div class="card-eyebrow">主源</div><b>湖南大学就业网</b><p><code>scc.hnu.edu.cn</code> · <code>getcareers</code> / <code>detail/career</code> / <code>getjobfairs</code></p></div>
+        <div class="card tight"><div class="card-eyebrow">全网检索源</div><b>BOSS 直聘 · 实习僧 · 职友集 · 牛客</b><p>企业官网与公众号、各高校就业网转载、百度爱企查（工商信息）</p></div>
+      </div>
+      <div class="source-links">
+        <a href="https://scc.hnu.edu.cn" target="_blank" rel="noopener noreferrer">湖南大学就业网 · scc.hnu.edu.cn ↗</a>
+        <a href="https://www.xynova.com.cn" target="_blank" rel="noopener noreferrer">曦诺未来 Xynova · 官网 ↗</a>
+        <a href="https://flexiv.cn/join" target="_blank" rel="noopener noreferrer">非夕科技 Flexiv · 招聘 ↗</a>
+        <a href="https://pudutech.zhiye.com/campus" target="_blank" rel="noopener noreferrer">普渡机器人 · 校招 ↗</a>
+      </div>
+      <p class="fine">以上入口均出自规格书原文，2026-11-10 连通性核验返回 200；其余按原文保留为文本的投递链接未做实时核验。</p>
+
+      <h3>局限与假设</h3>
+      <div class="mini-list limits">
+        <div><b>跨校聚合流</b>　<code>getcareers</code> 返回 20+ 校混合数据，须按 <code>school_name</code> 过滤，否则场次会被误计。</div>
+        <div><b>列表字段不可靠</b>　列表接口的 <code>day</code> / <code>start_time</code> / <code>address</code> 常为空，真实时间地点只能从详情页取。</div>
+        <div><b>死栏目</b>　「实习招聘」栏目 <code>menu_id=3231</code> 不作岗池。</div>
+        <div><b>届别口径</b>　多数校招写 2027 届，用户是 2028 届；2028 届需主动向 HR 确认，不默认可投也不剔除。</div>
+        <div><b>不编造</b>　查不到如实写「未核实」，不补全、不推测成事实；不替用户投递简历、不发邮件、不代注册账号。</div>
+        <div><b>基线时效</b>　§9 为 v15（2026-11-07）基线状态，须每期按 §10 增量更新；本站点为静态计划呈现，不实时抓取岗位。</div>
+        <div><b>外部链接</b>　主源与已核验入口提供直链；其余投递链接按规格书原文保留为文本，未做实时可达性核验，请以企业官网 / 招聘平台当前页面为准。</div>
+      </div>
+
+      <h3>环境备忘</h3>
+      <div class="klist">
+        <div class="krow"><div class="klabel">运行时</div><div class="kval">Python 3.13（managed 版），Windows + Git Bash</div></div>
+        <div class="krow"><div class="klabel">HTTP</div><div class="kval">一律走 <code>curl</code> 子进程（见 §5.5 第 6、7 条）</div></div>
+        <div class="krow"><div class="klabel">检索超时</div><div class="kval"><code>WebSearch</code> 偶发超时，失败重试或改用网页抓取</div></div>
+        <div class="krow"><div class="klabel">文件位置</div><div class="kval">中间文件放工作区相对路径，成品放 <code>output/</code></div></div>
+        <div class="krow"><div class="klabel">HTML 生成</div><div class="kval">用 Python 拼字符串时注意中文引号与 f-string 花括号转义；遇反复转义问题，直接用文件写入工具生成 HTML 更稳</div></div>
+        <div class="krow"><div class="klabel">主题</div><div class="kval">当前 IDE 主题为 dark，报告沿用深色主题</div></div>
+      </div>
+
+      <div class="section-subhead"><h3>版本记录</h3><span>规格书 §12</span></div>
+      <div class="ver-list">
+        <div class="ver"><span>v1–v5</span><div>10/20–10/23　打通就业网接口、双选会企业清单解析</div></div>
+        <div class="ver"><span>v6–v9</span><div>10/24–10/30　逐日抓取法定型、详情页 <code>career.company</code> 解析定型、星邦 / 宇树 / 特斯拉发现</div></div>
+        <div class="ver"><span>v10–v11</span><div>10/31–11/03　曦诺未来 S+ 发现、湖南具身智能创新中心与王耀南通道发现</div></div>
+        <div class="ver"><span>v12–v14</span><div>11/04–11/06　<code>meet_time</code> 字段修正、宣讲窗口关闭确认</div></div>
+        <div class="ver cur"><span>v15</span><div>11/07　新增 4 个高匹配力控实习岗（银河通用 / 接物智能 / 蓝思实习 / 自变量），32 场宣讲全跳过，主线全面转线上</div></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <b>机器人实习机会筛选计划 · 2028 届</b>
+      <span>规格书 v15 的可视化站点 · 内容严格依据计划原文整理</span>
+    </div>
+    <div class="footer-meta">
+      <span>基线版本 v15 · 打包 2026-11-07</span>
+      <span>站点生成 2026-11-10</span>
+      <a href="https://github.com/sxs159733/robot-internship-radar-2028" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部" title="返回顶部">↑</button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
